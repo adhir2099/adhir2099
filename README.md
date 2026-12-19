@@ -2,15 +2,23 @@
 
 # Hi, I'm Adhir&nbsp;🦖
 
-**Full-stack web developer. Getting started in game development.**
+**Software Engineer.** Building web applications, backend services, and CLI tools, with game development on the side.
 
-Frontend when the sun's up. Backend when it's not.
+<img src="assets/dino-workshop.webp" width="100%" alt="Pixel art of a dinosaur coding in a jungle workshop, with a game controller and a small battle bot nearby.">
 
-<img src="assets/dino-workshop.png" width="100%" alt="Pixel art of a dinosaur coding in a jungle workshop, with a game controller and a small battle bot nearby.">
+I build frontend interfaces with JavaScript, TypeScript, React, and Next.js, and backend systems with **PHP, Laravel, Node.js, and Go** backed by MySQL. PHP is still my favorite. 🐐
 
-I build web interfaces with JavaScript, TypeScript, React, and Next.js, and backends with **PHP and Node.js**. MySQL handles the data. PHP is still my favorite. 🐐
+I also work with Python and explore AI tooling and application security through small practical projects.
 
-I also work with Go, Python, and Laravel, and I'm expanding my knowledge of AI and cybersecurity.
+## Selected projects
+
+- **[STH Finder](https://sthfinder.vercel.app/)** — Hot Wheels collector catalog built with Next.js for searching models, browsing variants, and tracking a personal garage.
+- **[spriteman](https://github.com/adhir2099/spriteman)** — Go CLI that packs loose `.png` sprites into texture atlases with metadata for Godot 4, PixiJS, Phaser 3, TexturePacker, and Web CSS.
+- **[env-guard](https://github.com/adhir2099/env-guard)** — Go CLI that audits `.env` files against `.env.example` for missing or undocumented keys, type mismatches, `.gitignore` gaps, and leaked secrets.
+- **[initials-avatar-php](https://github.com/adhir2099/initials-avatar-php)** — Standalone PHP 8.2+ Composer library ([Packagist](https://packagist.org/packages/adhir2099/initials-avatar)) for generating deterministic SVG, PNG (GD), and Base64 Data URI initial avatars.
+- **[dino-agents](https://github.com/adhir2099/dino-agents)** — Interactive 2D behavior-tree, utility-AI, and A\* pathfinding sandbox built with TypeScript and PixiJS v8 ([Live demo](https://adhir2099.github.io/dino-agents/)).
+- **[prompt-xray](https://github.com/adhir2099/prompt-xray)** — Client-side prompt-injection, invisible Unicode, homoglyph, and secret-leak inspector built with TypeScript ([Live demo](https://adhir2099.github.io/prompt-xray/)).
+- **[pixi-forge](https://github.com/adhir2099/pixi-forge)** — PixiJS v8 + TypeScript + Vite 2D game starter with a playable arcade demo ([Live demo](https://adhir2099.github.io/pixi-forge/)).
 
 ## My toolkit
 
@@ -45,13 +53,8 @@ Godot for game development, Blender for creating assets. I'm at the beginning, e
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" width="40" height="40" alt="Blender">
 </p>
 
-## From my web projects
-
-- [Play my 2048](https://adhir2099.github.io/2048/), built with JavaScript, PixiJS, and GSAP. [Source code](https://github.com/adhir2099/2048).
-- [Explore PokeApp](https://poke-dex-app-two.vercel.app/), a Pokédex built with Next.js and TypeScript. [Source code](https://github.com/adhir2099/PokeApp).
-
 ## Beyond the code
 
 Dinosaurs, battle bots, and games are always good conversation starters.
 
-[Talk tech with me on LinkedIn](https://www.linkedin.com/in/adhir-serrano/) · [Browse my repositories](https://github.com/adhir2099?tab=repositories)
+[Talk tech with me on LinkedIn](https://www.linkedin.com/in/adhir-serrano/) · [Check out STH Finder](https://sthfinder.vercel.app/) · [Browse my repositories](https://github.com/adhir2099?tab=repositories)
